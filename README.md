@@ -2,8 +2,6 @@
 
 Run **Qwen 4 35B-A3B** locally off an external SSD with `llama.cpp` and wire it directly into **Claude Code** on Windows — no Claude Pro subscription required.
 
-This guide is ready to paste directly into Notion or save as a GitHub `README.md`.
-
 ## What You’ll Need
 
 - **OS:** Windows 11 (tested on Windows 11 Pro)
